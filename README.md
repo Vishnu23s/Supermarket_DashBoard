@@ -1,5 +1,4 @@
-<img width="967" height="546" alt="image" src="https://github.com/user-attachments/assets/d7064eb0-38c4-461f-97fa-1bc5225a48d0" /># Supermarket_DashBoard
 Developed an interactive Happybasket Supermarket Power BI dashboard to analyze product performance, sales trends, customer behavior, and transaction patterns. Provided insights into revenue, product categories, customer spending, payment methods, voucher eligibility, and inventory levels.
-<img width="967" height="547" alt="image" src="https://github.com/user-attachments/assets/edd493d5-0fd3-4329-8751-d9338b41f6f7" />
-<img width="967" height="546" alt="image" src="https://github.com/user-attachments/assets/4d772a87-0571-4a75-97ed-1692691e1a05" />
-<img width="967" height="546" alt="image" src="https://github.com/user-attachments/assets/65a3bc69-2301-4f8a-a676-6745b404b751" />
+<img width="971" height="547" alt="image" src="https://github.com/user-attachments/assets/0be2658c-2657-4713-8ddd-b199274f1a11" />
+<img width="967" height="547" alt="image" src="https://github.com/user-attachments/assets/6fc94e3d-6afe-4dc5-b3d4-801af95596c6" />
+<img width="967" height="546" alt="image" src="https://github.com/user-attachments/assets/7d9c6493-e543-4b5d-92bd-5185fe5df9c5" />
